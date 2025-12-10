@@ -42,4 +42,3 @@ git+https://github.com/alexmercerind/youtube-search-python@main
 git+https://github.com/joetats/youtube_search@master
 bing-image-urls
 Cloudscraper
-py-youtube
